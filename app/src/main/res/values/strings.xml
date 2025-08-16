@@ -1,0 +1,8 @@
+<resources>
+    <string name="app_name">Virtual Camera</string>
+    <string name="txt_home">Home</string>
+    <string name="txt_virtual_camera">Virtual Camera</string>
+    <string name="txt_specific">Preview</string>
+    <string name="txt_setting">Settings</string>
+    <string name="hello_blank_fragment">Hello blank fragment</string>
+</resources>
